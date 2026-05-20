@@ -16,11 +16,13 @@
             Products/category/<span class="category" data-category="beauty">beauty</span>
           </h2>
         </div>
-        <div class="row" data-block="row" data-category="beauty"></div>
+        <div class="row" data-block="row" data-category="beauty">
+
+          
+        </div>
       </div>
  </section>
 
-   
   @endsection
 
   @include('partials.scripts')

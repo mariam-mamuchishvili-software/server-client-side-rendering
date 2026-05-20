@@ -3,7 +3,9 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('pages.server-side');
+    $database = config('storage');
+    ['products' => $products] = $database;
+ return view('pages.server-side', compact('products'));
 });
 
 
